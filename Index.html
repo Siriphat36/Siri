@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อาจารย์ ดร.อนุวัตน์ เพ็งพุฒ | Anuwat Pengput, Ph.D.</title>
+    <meta name="description" content="ประวัติส่วนตัว การศึกษา ประสบการณ์ทำงาน การสอน และผลงานวิชาการของ อาจารย์ ดร.อนุวัตน์ เพ็งพุฒ สาขาวิชาสาธารณสุขชุมชน วิทยาลัยการสาธารณสุขสิรินธร จังหวัดขอนแก่น">
+    
+    <!-- Google Fonts: Inter & IBM Plex Sans Thai -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"IBM Plex Sans Thai"', 'Inter', 'sans-serif'],
+                        en: ['Inter', '"IBM Plex Sans Thai"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-200 antialiased selection:bg-sky-500/20 selection:text-sky-700 dark:selection:text-sky-300 transition-colors duration-300">
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium border border-slate-700 dark:border-slate-200">
+            <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            <span id="toast-message">คัดลอกข้อมูลเรียบร้อยแล้ว</span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 w-full glass-nav bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand / Logo -->
+                <a href="#about" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center font-en font-bold text-sm tracking-tight group-hover:scale-105 transition-transform">
+                        AP
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="font-semibold text-sm tracking-tight text-slate-900 dark:text-white block leading-none">ดร.อนุวัตน์ เพ็งพุฒ</span>
+                        <span class="font-en text-[11px] text-slate-500 dark:text-slate-400">Anuwat Pengput, Ph.D.</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
+                    <a href="#about" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">ข้อมูลทั่วไป</a>
+                    <a href="#education" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">การศึกษา</a>
+                    <a href="#experience" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">ประสบการณ์</a>
+                    <a href="#teaching" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">การสอน</a>
+                    <a href="#skills" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">ทักษะ & สมาชิก</a>
+                    <a href="#publications" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-white transition-colors">ผลงานวิชาการ</a>
+                </nav>
+
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center gap-2">
+                    <button id="theme-toggle" aria-label="สลับโหมดสี" class="p-2.5 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <!-- Sun Icon (shown in dark mode) -->
+                        <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                        <!-- Moon Icon (shown in light mode) -->
+                        <svg id="moon-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="เปิดเมนู" class="md:hidden p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">ข้อมูลทั่วไป</a>
+            <a href="#education" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">การศึกษา</a>
+            <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">ประสบการณ์ทำงาน</a>
+            <a href="#teaching" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">การสอน</a>
+            <a href="#skills" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">ทักษะ & สมาชิก</a>
+            <a href="#publications" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">ผลงานวิชาการ</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-20 sm:space-y-24">
+
+        <!-- 1. HERO / ABOUT SECTION -->
+        <section id="about" class="scroll-mt-24">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-start justify-between gap-8">
+                    <div class="space-y-4 max-w-2xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/70 dark:border-sky-800/60">
+                            <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+                            Biomedical Informatics & Public Health
+                        </div>
+                        
+                        <div>
+                            <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+                                อาจารย์ ดร.อนุวัตน์ เพ็งพุฒ
+                            </h1>
+                            <p class="font-en text-base sm:text-lg font-medium text-slate-500 dark:text-slate-400 mt-1">
+                                Anuwat Pengput, Ph.D.
+                            </p>
+                        </div>
+
+                        <div class="space-y-1 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                            <p class="font-semibold text-slate-800 dark:text-slate-100">อาจารย์และหัวหน้างานการจัดการเรียนการสอน หลักสูตรภาคปกติ</p>
+                            <p>สาขาวิชาสาธารณสุขชุมชน วิทยาลัยการสาธารณสุขสิรินธร จังหวัดขอนแก่น</p>
+                            <p>คณะสาธารณสุขศาสตร์และสหเวชศาสตร์ สถาบันพระบรมราชชนก กระทรวงสาธารณสุข</p>
+                        </div>
+
+                        <!-- Contact Details -->
+                        <div class="pt-3 space-y-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                            <div class="flex items-start gap-2.5">
+                                <svg class="w-4 h-4 mt-0.5 text-slate-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                                <span>90/1 หมู่ 4 ถนนอนามัย ตำบลในเมือง อำเภอเมืองขอนแก่น จังหวัดขอนแก่น 40000</span>
+                            </div>
+                            
+                            <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                                <button onclick="copyToClipboard('anuwat@scphkk.ac.th', 'คัดลอกอีเมล anuwat@scphkk.ac.th แล้ว')" class="inline-flex items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors group">
+                                    <svg class="w-4 h-4 text-slate-400 group-hover:text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="font-en">anuwat@scphkk.ac.th</span>
+                                    <span class="text-[11px] px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 group-hover:bg-sky-50 dark:group-hover:bg-sky-900/40 group-hover:text-sky-600">คัดลอก</span>
+                                </button>
+
+                                <a href="tel:+66971074698" class="inline-flex items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                    <span class="font-en">+66 97 107 4698</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Avatar Placeholder & Quick Stats -->
+                    <div class="flex flex-col items-start md:items-end justify-between gap-6 shrink-0">
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-950 dark:from-slate-800 dark:to-slate-900 border border-slate-200 dark:border-slate-700 flex flex-col items-center justify-center text-white shadow-sm">
+                            <span class="font-en text-2xl sm:text-3xl font-bold tracking-wider">AP</span>
+                            <span class="font-en text-[10px] uppercase tracking-widest text-slate-400 mt-1">Ph.D.</span>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 w-full md:w-auto text-center">
+                            <div class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                <div class="font-en font-bold text-lg text-slate-900 dark:text-white">11</div>
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400">ตีพิมพ์วิชาการ</div>
+                            </div>
+                            <div class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                <div class="font-en font-bold text-lg text-slate-900 dark:text-white">11</div>
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400">นำเสนอผลงาน</div>
+                            </div>
+                            <div class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                <div class="font-en font-bold text-lg text-slate-900 dark:text-white">14</div>
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400">รายวิชาที่สอน</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Profiles / Links -->
+                <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2.5">
+                    <span class="text-xs font-medium text-slate-400 mr-1">Academic Profiles:</span>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="font-en inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="font-en inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://scholar.google.com/scholar?q=Anuwat+Pengput" target="_blank" rel="noopener noreferrer" class="font-en inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                        Google Scholar
+                    </a>
+                    <a href="https://www.researchgate.net/search?q=Anuwat%20Pengput" target="_blank" rel="noopener noreferrer" class="font-en inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        ResearchGate
+                    </a>
+                    <a href="#publications" class="font-en inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/60 dark:hover:bg-sky-900/60 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60 transition-colors">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                        Publication Dashboard
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. EDUCATION SECTION -->
+        <section id="education" class="scroll-mt-24 space-y-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">1. การศึกษา (Education)</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">ประวัติการศึกษาและหัวข้อวิทยานิพนธ์</p>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- University at Buffalo -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800">
+                        <div>
+                            <h3 class="font-en font-bold text-base sm:text-lg text-slate-900 dark:text-white">University at Buffalo, State University of New York, USA</h3>
+                            <p class="font-en text-xs sm:text-sm text-slate-500 dark:text-slate-400">Department of Biomedical Informatics, Jacobs School of Medicine and Biomedical Sciences</p>
+                        </div>
+                        <span class="font-en inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start">
+                            2020 – 2024
+                        </span>
+                    </div>
+
+                    <div class="mt-4 space-y-5">
+                        <div class="relative pl-4 border-l-2 border-sky-500">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">ปริญญาเอก - <span class="font-en">Doctor of Philosophy in Biomedical Informatics (Biomedical Ontology)</span></h4>
+                                <span class="font-en text-xs font-semibold text-sky-600 dark:text-sky-400">2024</span>
+                            </div>
+                            <p class="font-en text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
+                                <span class="font-medium text-slate-800 dark:text-slate-200">Dissertation:</span> Development and Use of Cholangiocarcinoma Ontology for Analysis of Risk Factors in a Research Cohort in Thailand
+                            </p>
+                        </div>
+
+                        <div class="relative pl-4 border-l-2 border-slate-300 dark:border-slate-700">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">ปริญญาโท - <span class="font-en">Master of Science in Biomedical Informatics (Public Health Informatics)</span></h4>
+                                <span class="font-en text-xs font-semibold text-slate-500 dark:text-slate-400">2020</span>
+                            </div>
+                            <p class="font-en text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
+                                <span class="font-medium text-slate-800 dark:text-slate-200">Master Project:</span> Spatial Epidemiological Analysis and Geographical Information System of Opioid Overdoses in New York State
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khon Kaen University -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800">
+                        <div>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">คณะสาธารณสุขศาสตร์ มหาวิทยาลัยขอนแก่น</h3>
+                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">ภาควิชาชีวสถิติและระบาดวิทยา</p>
+                        </div>
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start">
+                            พ.ศ. 2554 – 2559
+                        </span>
+                    </div>
+
+                    <div class="mt-4 space-y-5">
+                        <div class="relative pl-4 border-l-2 border-slate-300 dark:border-slate-700">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">ปริญญาโท - สาธารณสุขศาสตรมหาบัณฑิต (ชีวสถิติ)</h4>
+                                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2559</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
+                                <span class="font-medium text-slate-800 dark:text-slate-200">วิทยานิพนธ์:</span> คุณภาพรายงานวิจัยเชิงทดลองแบบสุ่มที่มีกลุ่มควบคุม (Randomized Controlled Trials; RCTs) ในวารสารทางการแพทย์และสาธารณสุขไทย
+                            </p>
+                        </div>
+
+                        <div class="relative pl-4 border-l-2 border-slate-300 dark:border-slate-700">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">ปริญญาตรี - สาธารณสุขศาสตรบัณฑิต (สาธารณสุขศาสตร์)</h4>
+                                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2554</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
+                                <span class="font-medium text-slate-800 dark:text-slate-200">รายงานศึกษาพิเศษทางด้านสาธารณสุข:</span> ภาวะสุขภาพจิตในผู้สูงอายุบ้านโพธิ์ทอง หมู่ 12 ตำบลสงเปลือย อำเภอนามน จังหวัดกาฬสินธุ์
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sirindhorn College of Public Health -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800">
+                        <div>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">วิทยาลัยการสาธารณสุขสิรินธร จังหวัดขอนแก่น</h3>
+                        </div>
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start">
+                            พ.ศ. 2552
+                        </span>
+                    </div>
+
+                    <div class="mt-4">
+                        <div class="relative pl-4 border-l-2 border-slate-300 dark:border-slate-700">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">ประกาศนียบัตรวิชาชีพชั้นสูงสาธารณสุขศาสตร์ (สาธารณสุขชุมชน)</h4>
+                                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">2552</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
+                                <span class="font-medium text-slate-800 dark:text-slate-200">รายงานวิจัย:</span> การศึกษารูปแบบการปรับเปลี่ยนพฤติกรรมของกลุ่มที่มีภาวะเสี่ยงต่อโรคเบาหวานแบบมีส่วนร่วม ประจำปี 2552 กรณีศึกษาบ้านดอนยานอง หมู่ 3 ตำบลหนองภัยศูนย์ อำเภอเมือง จังหวัดหนองบัวลำภู
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. WORK EXPERIENCE SECTION -->
+        <section id="experience" class="scroll-mt-24 space-y-6">
+            <div>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">2. ประสบการณ์ทำงาน (Experience)</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">เส้นทางการทำงานด้านสาธารณสุข ทุนการศึกษา และวิชาการ</p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <div class="relative border-l border-slate-200 dark:border-slate-800 ml-2.5 space-y-8">
+                    
+                    <!-- Current Role -->
+                    <div class="relative pl-6">
+                        <span class="absolute -left-2 top-1.5 w-4 h-4 rounded-full bg-sky-500 ring-4 ring-white dark:ring-slate-900"></span>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                            <h3 class="font-bold text-base text-slate-900 dark:text-white">สาขาวิชาสาธารณสุขชุมชน วิทยาลัยการสาธารณสุขสิรินธร จังหวัดขอนแก่น</h3>
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 self-start">
+                                2566 – ปัจจุบัน
+                            </span>
+                        </div>
+                        <ul class="mt-2.5 space-y-1.5 text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-center justify-between gap-2">
+                                <span>• หัวหน้างานการจัดการเรียนการสอน หลักสูตรสาธารณสุขศาสตรบัณฑิต ภาคปกติ</span>
+                                <span class="text-xs text-slate-400 shrink-0">2568 – ปัจจุบัน</span>
+                            </li>
+                            <li class="flex items-center justify-between gap-2">
+                                <span>• อาจารย์</span>
+                                <span class="text-xs text-slate-400 shrink-0">2566 – ปัจจุบัน</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Scholarship -->
+                    <div class="relative pl-6">
+                        <span class="absolute -left-1.5 top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-slate-900"></span>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                            <h3 class="font-semibold text-base text-slate-900 dark:text-white">ลาศึกษาต่อ-รับทุนรัฐบาลกระทรวงสาธารณสุข ระดับปริญญาโท-เอก ณ ต่างประเทศ</h3>
+                            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2561 – 2567</span>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">นักเรียนทุนรัฐบาล</p>
+                    </div>
+
+                    <!-- UB Dining -->
+                    <div class="relative pl-6">
+                        <span class="absolute -left-1.5 top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-slate-900"></span>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                            <h3 class="font-en font-semibold text-base text-slate-900 dark:text-white">Campus Dining and Shop, University at Buffalo, New York, USA</h3>
+                            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2564 – 2566</span>
+                        </div>
+                        <p class="font-en text-sm text-slate-600 dark:text-slate-300 mt-1">Food services</p>
+                    </div>
+
+                    <!-- Huai Mek -->
+                    <div class="relative pl-6">
+                        <span class="absolute -left-1.5 top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-slate-900"></span>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                            <h3 class="font-semibold text-base text-slate-900 dark:text-white">สำนักงานสาธารณสุขอำเภอห้วยเม็ก จังหวัดกาฬสินธุ์ กระทรวงสาธารณสุข</h3>
+                            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2560 – 2566</span>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">นักวิชาการสาธารณสุขชำนาญการ</p>
+                    </div>
+
+                    <!-- Song Plueay -->
+                    <div class="relative pl-6">
+                        <span class="absolute -left-1.5 top-1.5 w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-700 ring-4 ring-white dark:ring-slate-900"></span>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                            <h3 class="font-semibold text-base text-slate-900 dark:text-white">โรงพยาบาลส่งเสริมสุขภาพตำบลสงเปลือย อำเภอนามน จังหวัดกาฬสินธุ์ กระทรวงสาธารณสุข</h3>
+                            <span class="text-xs font-medium text-slate-500 dark:text-slate-400">2552 – 2560</span>
+                        </div>
+                        <ul class="mt-2 space-y-1 text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-center justify-between gap-2">
+                                <span>• นักวิชาการสาธารณสุขปฏิบัติการ</span>
+                                <span class="text-xs text-slate-400">2559 – 2560</span>
+                            </li>
+                            <li class="flex items-center justify-between gap-2">
+                                <span>• เจ้าพนักงานสาธารณสุขปฏิบัติงาน</span>
+                                <span class="text-xs text-slate-400">2552 – 2559</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TEACHING SECTION -->
+        <section id="teaching" class="scroll-mt-24 space-y-6">
+            <div>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">3. การสอนภาคทฤษฎีและปฏิบัติการ (Teaching)</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">รายวิชาที่รับผิดชอบสอนในระดับอนุปริญญา ปริญญาตรี และปริญญาโท</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Master's Degree -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col">
+                    <div class="mb-4">
+                        <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 mb-2">ระดับปริญญาโท</span>
+                        <h3 class="font-bold text-base text-slate-900 dark:text-white">หลักสูตรสาธารณสุขศาสตรมหาบัณฑิต</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm flex-1">
+                        <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                            <div class="font-medium text-slate-900 dark:text-slate-100">นวัตกรรมและเทคโนโลยีดิจิทัลในงานสาธารณสุขระดับปฐมภูมิ</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">พ.ศ. 2568 – ปัจจุบัน</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Associate Degree -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col">
+                    <div class="mb-4">
+                        <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 mb-2">ระดับอนุปริญญา</span>
+                        <h3 class="font-bold text-base text-slate-900 dark:text-white">หลักสูตร ปวส.เวชกิจฉุกเฉิน</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm flex-1">
+                        <li class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+                            <div class="font-medium text-slate-900 dark:text-slate-100">การใช้ปัญญาประดิษฐ์อย่างชาญฉลาด</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">พ.ศ. 2569 – ปัจจุบัน</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Summary Card for Bachelor's -->
+                <div class="bg-gradient-to-br from-slate-900 to-slate-800 dark:from-slate-800 dark:to-slate-900 rounded-2xl p-6 text-white shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/10 text-sky-300 mb-2">ระดับปริญญาตรี</span>
+                        <h3 class="font-bold text-base">หลักสูตรสาธารณสุขศาสตรบัณฑิต</h3>
+                        <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                            รับผิดชอบการสอนทั้งภาคทฤษฎีและภาคปฏิบัติการครอบคลุมด้านวิทยาการระบาด ชีวสถิติ การวิจัย AI และเทคโนโลยีดิจิทัลสำหรับงานสาธารณสุขชุมชน
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+                        <span>จำนวนรายวิชา</span>
+                        <span class="font-en font-bold text-base text-white">12 รายวิชา</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bachelor's Courses Full Grid -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <h3 class="font-bold text-base text-slate-900 dark:text-white mb-4">รายวิชาในหลักสูตรสาธารณสุขศาสตรบัณฑิต (ปริญญาตรี)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">AI ในชีวิตยุคดิจิทัล</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2569 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">วิทยาการระบาด</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">คอมพิวเตอร์สำหรับงานสาธารณสุขชุมชน</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">ชีวสถิติ</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">การวิจัยด้านสาธารณสุข 1 และ 2</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">อาชีวอนามัยและความปลอดภัยในการทำงาน</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">การฝึกประสบการณ์สาธารณสุข 3 (ภาคชุมชน)</span>
+                        <span class="text-xs text-sky-600 dark:text-sky-400 mt-1.5">2567 – ปัจจุบัน</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">ภาษาอังกฤษเชิงวิชาการ</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">2567 – 2568</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">การฝึกประสบการณ์สาธารณสุข 2 (อนามัยสิ่งแวดล้อมและอาชีวอนามัยฯ)</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">2567 – 2568</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">การป้องกันและควบคุมโรค</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">2567 – 2568</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">การรู้ดิจิทัล</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">2567 – 2568</span>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 flex flex-col justify-between">
+                        <span class="font-medium text-slate-800 dark:text-slate-200">วิถีชีวิตและการออกกำลังกาย</span>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">2567 – 2568</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SKILLS & MEMBERSHIPS SECTION -->
+        <section id="skills" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Skills (5 cols) -->
+            <div class="lg:col-span-5 space-y-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">4. ทักษะ (Skills)</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">ภาษาโปรแกรมและเครื่องมือวิเคราะห์ข้อมูลวิจัย</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-6">
+                    <!-- Programming Languages -->
+                    <div>
+                        <h3 class="font-en text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Programming Languages</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">R</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">Python</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">SQL</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">Prolog</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60">SPARQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Statistical & Data Analysis -->
+                    <div>
+                        <h3 class="font-en text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Statistics & Ontology</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SAS</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">STATA</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Minitab</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SPSS</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Protégé Ontology Editor</span>
+                        </div>
+                    </div>
+
+                    <!-- Systematic Review & Reference -->
+                    <div>
+                        <h3 class="font-en text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Systematic Review & Reference</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">RevMAN</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Covidence</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Rayyan</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">EndNote</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Zotero</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Mendeley</span>
+                        </div>
+                    </div>
+
+                    <!-- GIS & Productivity -->
+                    <div>
+                        <h3 class="font-en text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">GIS & Productivity</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">QGIS</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">GeoDA</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ArcGIS</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Microsoft Office</span>
+                            <span class="font-en px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Access</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memberships (7 cols) -->
+            <div class="lg:col-span-7 space-y-6">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">5. สมาชิก (Memberships)</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">สมาคมวิชาชีพและเครือข่ายวิจัยระดับชาติและนานาชาติ</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm divide-y divide-slate-100 dark:divide-slate-800">
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">Sigma Xi, The Scientific Research Honor Society</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2025 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">Asia eHealth Information Network (AeHIN)</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2025 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">International Society for Biocuration (ISB)</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2024 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">International Association for Ontology and its Applications</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2023 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">American Medical Informatics Association (AMIA)</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2023 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">The Cochrane Collaboration</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2020 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">The Council of Community-Public Health, Thailand</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2016 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">The Public Health Professional Association of Thailand</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2014 – present</span>
+                    </div>
+                    <div class="p-4 flex items-center justify-between gap-4">
+                        <span class="font-en text-sm font-medium text-slate-800 dark:text-slate-200">The Princess Mother's Medical Volunteer Foundation, Thailand</span>
+                        <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400 shrink-0">2009 – present</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PUBLICATIONS & PRESENTATIONS SECTION -->
+        <section id="publications" class="scroll-mt-24 space-y-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">6. การเผยแพร่ผลงานวิชาการ (Publications)</h2>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">บทความวิจัยในวารสารวิชาการ รายงานการประชุม และผลงานนำเสนอ</p>
+                </div>
+
+                <!-- Search Box -->
+                <div class="relative w-full md:w-72">
+                    <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    <input type="text" id="pub-search" placeholder="ค้นหาชื่องานวิจัย, ปี, วารสาร..." class="w-full pl-10 pr-4 py-2 rounded-xl text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500 transition-all">
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap gap-2">
+                <button onclick="filterPubs('all')" data-filter="all" class="pub-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-900 text-white dark:bg-white dark:text-slate-900 transition-colors">
+                    ทั้งหมด (22)
+                </button>
+                <button onclick="filterPubs('journal')" data-filter="journal" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    วารสารวิชาการ (7)
+                </button>
+                <button onclick="filterPubs('proceeding')" data-filter="proceeding" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    งานประชุมวิชาการ Proceedings (4)
+                </button>
+                <button onclick="filterPubs('presentation')" data-filter="presentation" class="pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    นำเสนอผลงานวิชาการ (11)
+                </button>
+            </div>
+
+            <!-- Publications List Container -->
+            <div id="publications-list" class="space-y-4">
+                <!-- Rendered via JavaScript for clean filtering & copy citation -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="pub-empty" class="hidden bg-white dark:bg-slate-900 rounded-2xl p-10 text-center border border-slate-200/80 dark:border-slate-800">
+                <p class="text-sm text-slate-500 dark:text-slate-400">ไม่พบผลงานวิชาการที่ตรงกับคำค้นหาของคุณ</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-950 mt-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div>
+                <p class="font-medium text-slate-700 dark:text-slate-300">อาจารย์ ดร.อนุวัตน์ เพ็งพุฒ (Anuwat Pengput, Ph.D.)</p>
+                <p class="mt-0.5">วิทยาลัยการสาธารณสุขสิรินธร จังหวัดขอนแก่น สถาบันพระบรมราชชนก</p>
+            </div>
+            <div class="font-en text-center sm:text-right">
+                <p>&copy; <span id="current-year"></span> Anuwat Pengput. All rights reserved.</p>
+                <p class="mt-0.5 text-[11px] text-slate-400">Hosted on GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Script -->
+    <script>
+        // Publication Data from CV
+        const publicationsData = [
+            // Peer-reviewed Journals (7)
+            {
+                id: 'j1',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2026',
+                citation: 'Pengput, A., Diehl, A. Ontology development and use for cholangiocarcinoma risk factors and predictions: a term enrichment data analysis and machine learning classification. J Biomed Semant 17, 2 (2026).',
+                doi: 'https://doi.org/10.1186/s13326-025-00345-2',
+                badge: 'Journal of Biomedical Semantics'
+            },
+            {
+                id: 'j2',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2023',
+                citation: 'Pengput, A., Sucharit, C., Nopsopon, T., Sungthong, B., Pongpirul, K. (2023). Quality of Reporting of Randomized Controlled Trials of Top 10 Herbs Prescribed in Thailand. Journal of Herbal Medicine. Volume 41, September 2023, 100739.',
+                doi: 'https://doi.org/10.1016/j.hermed.2023.100739',
+                badge: 'Journal of Herbal Medicine'
+            },
+            {
+                id: 'j3',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2022',
+                citation: 'Pengput, A., and Schwartz G., D. (2022). Telemedicine in Southeast Asia: A Systematic Review. Telemedicine and e-Health. Dec;28(12):1711-1733. Epub 2022 Apr 12.',
+                doi: 'https://doi.org/10.1089/tmj.2021.0516',
+                badge: 'Telemedicine and e-Health'
+            },
+            {
+                id: 'j4',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2020',
+                citation: 'Pengput, A., and Schwartz G., D. (2020). Risk Factors for Opisthorchis Viverrini Infection: A Systematic Review. Journal of Infection and Public Health. 13(9):1265-1273.',
+                doi: 'https://doi.org/10.1016/j.jiph.2020.05.028',
+                badge: 'Journal of Infection and Public Health'
+            },
+            {
+                id: 'j5',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2018',
+                citation: 'Pengput, A., Sucharit, C., Thepkhan, D., and Pramual, P. (2018). Factors associated to reinfection of Opisthorchis Viverrini in Namon district, Kalasin province, Thailand. Research and Development Health System Journal, 11(1), 403-410.',
+                doi: '',
+                badge: 'Research and Development Health System Journal'
+            },
+            {
+                id: 'j6',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2017',
+                citation: 'Pengput, A., and Pramual, P. (2017). Factors Associated with the Risk of Pesticide Residues by Cholinesterase Blood Test of Agriculturists in Songplueay Sub-district, Namon District, Kalasin Province, Thailand. KKU Journal for Public Health Research, 10(1), 47-62.',
+                doi: '',
+                badge: 'KKU Journal for Public Health Research'
+            },
+            {
+                id: 'j7',
+                type: 'journal',
+                typeLabel: 'วารสารวิชาการ (Peer-reviewed Journal)',
+                year: '2016',
+                citation: 'Pengput, A., and Pattanittum, P. (2016). Quality of Reporting Randomized Controlled Trials in Thai Health Care Journals: A Systematic Review. Srinagarind Medical Journal, 31(3), 320-327.',
+                doi: '',
+                badge: 'Srinagarind Medical Journal'
+            },
+
+            // Conference Proceedings (4)
+            {
+                id: 'c1',
+                type: 'proceeding',
+                typeLabel: 'งานประชุมวิชาการ (Conference Proceeding)',
+                year: '2024',
+                citation: 'Pengput, A., & Ceusters, W. (2024). Setting the Scene to Link SNOMED CT to Realism-Based Ontologies. Studies in health technology and informatics: Proceedings of the 19th World Congress on Medical and Health Informatics (MedInfo 2023), 310, 84-88. Sydney, Australia.',
+                doi: 'https://doi.org/10.3233/SHTI230932',
+                badge: 'MedInfo 2023 (Sydney, Australia)'
+            },
+            {
+                id: 'c2',
+                type: 'proceeding',
+                typeLabel: 'งานประชุมวิชาการ (Conference Proceeding)',
+                year: '2023',
+                citation: 'Ceusters, W., & Pengput, A. (2023). Axiomatizing SNOMED CT Disorders: Should There Be Room for Interpretation?. Formal ontology in information systems: proceedings of the International Conference. FOIS (Conference), 377, 140-154. Sherbrooke, Canada.',
+                doi: 'https://doi.org/10.3233/FAIA231124',
+                badge: 'FOIS 2023 (Sherbrooke, Canada)'
+            },
+            {
+                id: 'c3',
+                type: 'proceeding',
+                typeLabel: 'งานประชุมวิชาการ (Conference Proceeding)',
+                year: '2023',
+                citation: 'Rabenberg, M., Pengput, A., & Ceusters, W. (2023). An Extendible Realism-Based Ontology for Kinship. CEUR workshop proceedings: The 14th International Conference of Biomedical Ontology (ICBO 2023). 3603, 25-35. Brasilia, DF, Brazil. PMCID: PMC11131162',
+                doi: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11131162/',
+                badge: 'ICBO 2023 (Brasilia, Brazil)'
+            },
+            {
+                id: 'c4',
+                type: 'proceeding',
+                typeLabel: 'งานประชุมวิชาการ (Conference Proceeding)',
+                year: '2022',
+                citation: 'Pengput, A., and Diehl D., A. (2022). Ontology Representation for Cholangiocarcinoma. CEUR Workshop Proceedings (CEUR-WS.org): ICBO 2022: International Conference on Biomedical Ontology. Vol-3805. E.1-7. The Michigan League, University of Michigan, Ann Arbor, MI, USA. September 25-28, 2022.',
+                doi: '',
+                badge: 'ICBO 2022 (Ann Arbor, MI, USA)'
+            },
+
+            // Presentations (11)
+            {
+                id: 'p6',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2025',
+                citation: 'Ouanin, K., Pimon, K., Diehl, A. D., and Pengput, A. (2025). Factors Associated with the Consumption of Dietary Supplements for Weight Loss in Thailand: A Systematic Review. The 2nd International Conference of PHAS, Ambassador Hotel Bangkok, Thailand, July 23-24, 2025.',
+                doi: '',
+                badge: 'PHAS 2025 (Bangkok, Thailand)'
+            },
+            {
+                id: 'p1',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2024',
+                citation: 'Pengput, A., and Diehl D., A. (2024). Cholangiocarcinoma-associated risk factors identified by ontology term enrichment analysis. 17th Annual International Biocuration Conference. Indian Biological Data Centre (IBDC), Regional Centre for Biotechnology (RCB), Faridabad and Department of Plant Molecular Biology, University of Delhi South Campus, India. March 5-8, 2024.',
+                doi: '',
+                badge: '17th Biocuration Conference (India)'
+            },
+            {
+                id: 'p7',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2024',
+                citation: 'Pengput, A., and Diehl D., A. (2024). Advanced Data Analysis for Cholangiocarcinoma Prediction: Development and Use of the Cholangiocarcinoma Ontology for Analysis of Risk Factors in a Research Cohort in Thailand. The 2024 Celebration of Student Academic Excellence Student Showcase. Alumni Arena, University at Buffalo, New York, USA. May 2, 2024.',
+                doi: '',
+                badge: 'University at Buffalo Showcase (USA)'
+            },
+            {
+                id: 'p8',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2023',
+                citation: 'Pengput, A., and Diehl D., A. (2023). Ontology-Assisted Data Analysis for Cholangiocarcinoma. AMIA 2023 Informatics Summit. Hyatt Regency Seattle, Seattle, WA, USA. March 13-16, 2023.',
+                doi: '',
+                badge: 'AMIA 2023 Informatics Summit (USA)'
+            },
+            {
+                id: 'p9',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2022',
+                citation: 'Pengput, A., and Diehl D., A. (2022). Development of Axiomatization for the Cholangiocarcinoma Ontology Using Common Logic Interchange Format. ICBO 2022: International Conference on Biomedical Ontology: "Lessons from Ontologies in Diverse Domains". The Michigan League, University of Michigan, Ann Arbor, MI, USA. September 25-28, 2022.',
+                doi: '',
+                badge: 'ICBO 2022 (USA)'
+            },
+            {
+                id: 'p2',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2017',
+                citation: 'Pengput, A., Sucharit, C., Sungthong, B., and Pongpiroon, K. (2017). Quality of Reporting Randomized Controlled Trials of Top Thai Herb Consume: A Systematic Review. Academic Conference of Ministry of Public Health 2017: 100 Years Thai Public Health for Thai Health. IMPACT Muang Thong Thani, Bangkok, Thailand, July 18-21, 2017.',
+                doi: '',
+                badge: 'MOPH Conference 2017 (Thailand)'
+            },
+            {
+                id: 'p3',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2016',
+                citation: 'Pengput, A., Sucharit, C., Thepkhan, D., and Pramual, P. (2016). Factors associated to reinfection of Opisthorchis Viverini in Namon district, Kalasin province, Thailand. The First International Conference on Health Equity 2016: Cancer Control in All Policies. Petcharat Garden Hotel, Roi-et, Thailand, August 3-5, 2016.',
+                doi: '',
+                badge: 'Health Equity 2016 (Roi-et, Thailand)'
+            },
+            {
+                id: 'p4',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2015',
+                citation: 'Pengput, A., and Pramual, P. (2015). Factors Associated with the Risk of Pesticide Residues by Cholinesterase Blood Test of Agriculturists in Songplueay Sub-district, Namon District, Kalasin Province, Thailand. The Fifth Conference of Health Network in Health Region 7. Rimpao Hotel, Kalasin, Thailand, October 22-23, 2015. Awarded: First runner-up best oral presentation.',
+                doi: '',
+                badge: '🏆 First Runner-up Best Oral Presentation'
+            },
+            {
+                id: 'p10',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2015',
+                citation: 'Pengput, A., and Pattanittum, P. (2015). Quality of Published Randomized Controlled Trials in Thai Health Care Journals. The 23rd Cochrane Colloquium. Reed Messe Wien Convention Centre, Vienna, Austria, October 3-7, 2015.',
+                doi: '',
+                badge: '23rd Cochrane Colloquium (Vienna, Austria)'
+            },
+            {
+                id: 'p11',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2015',
+                citation: 'Pengput, A., and Pramual, P. (2015). Factors Associated with the Risk of Pesticide Residues by Cholinesterase Blood Test of Agriculturists in Songplueay Sub-district, Namon District, Kalasin Province, Thailand. Academic Annual Conference 2015: Ministry of Public Health. Ambassador City Jomtien Hotel, Chonburi, Thailand, September 14-16, 2015.',
+                doi: '',
+                badge: 'MOPH Conference 2015 (Chonburi, Thailand)'
+            },
+            {
+                id: 'p5',
+                type: 'presentation',
+                typeLabel: 'นำเสนอในงานประชุมวิชาการ (Presentation)',
+                year: '2014',
+                citation: 'Pengput, A., and Pattanittum, P. (2014). Quality of Published Randomized Controlled Trials in Thai Health Care Journals. 6th International Conference on Public Health Among GMS Countries: Health Service System for a Borderless Community: Human Resource Development for a District Health System, Pullman Khon Kaen Raja Orchid Hotel, November 5-7, 2014.',
+                doi: '',
+                badge: '6th GMS Public Health Conference (Khon Kaen)'
+            }
+        ];
+
+        let currentFilter = 'all';
+        let currentSearch = '';
+
+        // Render Publications
+        function renderPublications() {
+            const container = document.getElementById('publications-list');
+            const emptyState = document.getElementById('pub-empty');
+            
+            const filtered = publicationsData.filter(item => {
+                const matchesType = currentFilter === 'all' || item.type === currentFilter;
+                const searchLower = currentSearch.toLowerCase();
+                const matchesSearch = !searchLower || 
+                    item.citation.toLowerCase().includes(searchLower) || 
+                    item.year.includes(searchLower) ||
+                    item.badge.toLowerCase().includes(searchLower);
+                return matchesType && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            container.innerHTML = filtered.map(pub => {
+                let tagStyle = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+                if (pub.type === 'journal') tagStyle = 'bg-sky-50 dark:bg-sky-950/70 text-sky-700 dark:text-sky-300 border border-sky-200/60 dark:border-sky-800/60';
+                if (pub.type === 'proceeding') tagStyle = 'bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60';
+                if (pub.type === 'presentation') tagStyle = 'bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-800/60';
+
+                // Escape quotes for inline onclick
+                const safeCitation = pub.citation.replace(/'/g, "\\'");
+
+                return `
+                    <article class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-slate-300 dark:hover:border-slate-700 transition-all">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-medium ${tagStyle}">
+                                    ${pub.typeLabel}
+                                </span>
+                                <span class="font-en text-xs font-medium text-slate-500 dark:text-slate-400">
+                                    • ${pub.badge}
+                                </span>
+                            </div>
+                            <span class="font-en text-xs font-bold px-2.5 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                ${pub.year}
+                            </span>
+                        </div>
+                        
+                        <p class="font-en text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                            ${pub.citation}
+                        </p>
+
+                        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/80 flex flex-wrap items-center gap-3">
+                            <button onclick="copyToClipboard('${safeCitation}', 'คัดลอกรายการอ้างอิงแล้ว')" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                คัดลอกอ้างอิง (Cite)
+                            </button>
+                            ${pub.doi ? `
+                                <a href="${pub.doi}" target="_blank" rel="noopener noreferrer" class="font-en inline-flex items-center gap-1 text-xs font-medium text-sky-600 dark:text-sky-400 hover:underline">
+                                    <span>DOI / Link</span>
+                                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                    </svg>
+                                </a>
+                            ` : ''}
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Filter Handler
+        function filterPubs(type) {
+            currentFilter = type;
+            document.querySelectorAll('.pub-tab').forEach(btn => {
+                if (btn.dataset.filter === type) {
+                    btn.className = 'pub-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-900 text-white dark:bg-white dark:text-slate-900 transition-colors';
+                } else {
+                    btn.className = 'pub-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+                }
+            });
+            renderPublications();
+        }
+
+        // Search Handler
+        document.getElementById('pub-search').addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            renderPublications();
+        });
+
+        // Clipboard Helper (using execCommand for broad iframe/browser compatibility)
+        function copyToClipboard(text, message) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast(message);
+            } catch (err) {
+                showToast('ไม่สามารถคัดลอกข้อความได้');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Toast Notification Helper
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+
+        // Dark / Light Theme Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const sunIcon = document.getElementById('sun-icon');
+        const moonIcon = document.getElementById('moon-icon');
+        const htmlEl = document.documentElement;
+
+        function updateThemeIcons() {
+            if (htmlEl.classList.contains('dark')) {
+                sunIcon.classList.remove('hidden');
+                moonIcon.classList.add('hidden');
+            } else {
+                sunIcon.classList.add('hidden');
+                moonIcon.classList.remove('hidden');
+            }
+        }
+
+        // Check saved or system preference
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        updateThemeIcons();
+
+        themeToggle.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            localStorage.theme = htmlEl.classList.contains('dark') ? 'dark' : 'light';
+            updateThemeIcons();
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Initialize
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        renderPublications();
+    </script>
+</body>
+</html>
